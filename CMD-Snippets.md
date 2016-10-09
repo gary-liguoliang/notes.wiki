@@ -13,3 +13,8 @@ RMDIR test || Exit /B %ERRORLEVEL%
 ```
 
 **note**: [not all commands follows the general ERRORLEVEL rules](http://ss64.com/nt/errorlevel.html)
+
+## sleep 5 seconds
+```
+ping 127.0.0.1 -n 6 > nul
+```
