@@ -46,3 +46,8 @@ ENDLOCAL & goto:eof
 ping 127.0.0.1 -n 6 > nul
 goto:eof
 ```
+
+## set system environment variables
+```
+setx TEST variable/M
+```
