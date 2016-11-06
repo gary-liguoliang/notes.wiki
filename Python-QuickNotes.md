@@ -1,6 +1,6 @@
 ## String
 
-### index
+**index**
 ```python
 >>> s = 'info@email.com'
 >>> s.index('o')
@@ -9,14 +9,14 @@
 12
 ```
 
-### adjust
+**adjust**
 ```python
 >>> s = 'info@email.com'
 >>> s.ljust(20, '.')
 'info@email.com......'
 ```
 
-### datetime
+**datetime**
 ```python
 >>> datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
 '20161106_172316'
@@ -26,32 +26,32 @@ datetime.datetime(2016, 11, 28, 0, 0)
 [python datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior)
 
 ## File Operation
-Get the path of current python file:
+**Get the path of current python file**
 ```python
     os.path.realpath(__file__)
 ```
 
-get folder path:
+**get folder path**
 
 ```python
     f = '/tmp/test/web/conf.xml'
     print os.path.dirname(f) #/tmp/test/web
 ```
 
-get folder name:
+**get folder name**
 ```python
     f = '/tmp/test/web/conf.xml'
-    print os.path.dirname(f).split('/')[-1]  #web
+    print os.path.dirname(f).split('/')[-1]  # web
 ```
 
-for each file:
+**for each file**
 ```python
 for root, dirs, files in os.walk(d1):
         for n in files:
             print os.path.join(root, n)
 ```
 
-find all pdf files:
+**find all pdf files**
 ```python
     for root, dirs, files in os.walk(d1):
         for f in files:
@@ -59,5 +59,17 @@ find all pdf files:
                  print(os.path.join(root, f))
 ```
 
-### reading / writing 
+**reading / writing**
+```python
+def get_email_list(email_file):
+    try:
+        with open(email_file) as f:
+            lines = f.read().splitlines()
+        return lines
+    except Exception:
+        return list()
 
+def add_to_processed_list(email):
+    with open('email_list_processed.txt', "a") as f2:
+        f2.write("%s\n" % email)
+```
