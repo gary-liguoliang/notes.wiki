@@ -1,12 +1,29 @@
 ## String
 
+### index
+```python
+>>> s = 'info@email.com'
+>>> s.index('o')
+3
+>>> s.rindex('o')
+12
+```
+
 ### adjust
 ```python
->>> s
-'info@email.com'
+>>> s = 'info@email.com'
 >>> s.ljust(20, '.')
 'info@email.com......'
 ```
+
+### datetime
+```python
+>>> datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
+'20161106_172316'
+>>> datetime.datetime.strptime('11/28/2016', "%m/%d/%Y")
+datetime.datetime(2016, 11, 28, 0, 0)
+```
+[python datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior)
 
 ## File Operation
 Get the path of current python file:
