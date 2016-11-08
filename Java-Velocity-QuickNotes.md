@@ -1,3 +1,4 @@
+**java**
 ```java
 public static void main(String[] args) throws IOException {
         Velocity.init();
@@ -28,4 +29,9 @@ public static void main(String[] args) throws IOException {
         writer.flush();
         writer.close();
    }
+```
+
+**vm template**
+```
+<Trade>$TradeId</Trade>
 ```
