@@ -12,7 +12,7 @@ Signals the end of a batch of Transact-SQL statements to the SQL Server utilitie
 SELECT @@VERSION
 ```
 
-**[IF...ELSE...](https://msdn.microsoft.com/en-us/library/ms182717.aspx)**
+**[IF...ELSE](https://msdn.microsoft.com/en-us/library/ms182717.aspx)**
 ```sql 
 IF @VAR = 'UAT'
 BEGIN
