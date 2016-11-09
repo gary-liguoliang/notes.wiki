@@ -1,11 +1,18 @@
 
 ## T-SQL SQL Server
+**[GO](https://msdn.microsoft.com/en-us/library/ms188037.aspx)**
+```sql
+GO [count]  
+```
+Signals the end of a batch of Transact-SQL statements to the SQL Server utilities.count-is a positive integer. The batch preceding GO will execute the specified number of times.
+
+
 **get SQL Server version**
 ```sql
 SELECT @@VERSION
 ```
 
-**IF...ELSE**
+**GCMIF...ELSE**
 ```sql 
 IF @VAR = 'UAT'
 BEGIN
