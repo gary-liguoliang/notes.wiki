@@ -20,6 +20,14 @@ BEGIN
 END
 ```
 
+**Check whether record exists**
+```sql
+IF NOT EXISTS (SELECT TOP 10 * FROM USERS WHERE USER_NAME = 'bot')
+    BEGIN
+        -- SQL
+    END
+```
+
 **SQLCMD**
 - run sql
 ```sqlcmd -S hostname\db -v VAR1='V1' -U user -P password -i input.sql -o output.log```
