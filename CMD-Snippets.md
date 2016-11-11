@@ -19,7 +19,20 @@ RMDIR test || Exit /B %ERRORLEVEL%
 ping 127.0.0.1 -n 6 > nul
 ```
 
-## stop service and double check
+## Process check
+```
+find by port: netstat -a -b | find /i "8828"
+kill by pid:  Taskkill /PID 27620 /F
+```
+
+## Services
+
+### stop start service
+```
+sc \\server stop service
+sc \\server start service
+```
+### stop service and double check
 ```
 :stop_service
 SETLOCAL
