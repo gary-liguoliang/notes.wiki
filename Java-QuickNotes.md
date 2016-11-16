@@ -20,3 +20,12 @@ public static void main(String[] args) throws Exception {
     }
 ```
 [example](http://stackoverflow.com/questions/2275443/how-to-timeout-a-thread)
+
+##Time
+### check duration 
+```java
+long startTime = System.nanoTime();
+//...
+long endTime = System.nanoTime();
+long duration = TimeUnit.NANOSECONDS.toMinutes(endTime - startTime);
+```
