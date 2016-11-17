@@ -78,3 +78,10 @@ IF EXIST TestData\excel_files rmdir /s/q TestData\excel_files|| Exit -1
 
 ## net share --- list all shared forlder
 ```net share```
+
+## msi install / uninstall
+
+```
+msiexec /x tools.msi /q
+msiexec /i tool.msi TARGETDIR="C:\dev\tools\latest\" /qb /L*V "c:\tmp\install.log"
+```
