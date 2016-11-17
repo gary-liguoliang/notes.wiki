@@ -29,3 +29,8 @@ long startTime = System.nanoTime();
 long endTime = System.nanoTime();
 long duration = TimeUnit.NANOSECONDS.toMinutes(endTime - startTime);
 ```
+
+## java CMD
+```
+java Djava.library.path=D:\dev\libs\JDBC\ -jar hello.jar
+```
