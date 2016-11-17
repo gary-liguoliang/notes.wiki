@@ -75,3 +75,6 @@ return code: `1` - `One of more files were copied successfully.` [robocopy retur
 ```
 IF EXIST TestData\excel_files rmdir /s/q TestData\excel_files|| Exit -1
 ```
+
+## net share --- list all shared forlder
+```net share```
