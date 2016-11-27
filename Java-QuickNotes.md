@@ -1,6 +1,26 @@
 ##Logging
 ```logger.debug("Logging in user {} with id {}", user.getName(), user.getId()); ```
 
+## JDBC
+```Java
+Connection connection = DriverManager.getConnection("jdbc:h2:mem:testDb", "sa", "");
+Statement statement = connection.createStatement();
+statement.execute(dropTable);
+statement.execute(createTable);
+connection.setAutoCommit(false);
+
+PreparedStatement ps = connection.prepareStatement("INSERT INTO EMPLOYEE (SID, REPORT_TO, NAME)" +
+                " VALUES (?, ?, 'EMP-NAME');");
+int id = 1;
+while (id <= 10) {
+    ps.setInt(1, id);
+    ps.setInt(2, id - 1);
+    ps.execute();
+    id++;
+  }
+connection.commit();
+```
+
 ##Timeout
 ```java
 public static void main(String[] args) throws Exception {
