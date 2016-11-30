@@ -76,8 +76,13 @@ return code: `1` - `One of more files were copied successfully.` [robocopy retur
 IF EXIST TestData\excel_files rmdir /s/q TestData\excel_files|| Exit -1
 ```
 
-## net share --- list all shared forlder
-```net share```
+## net share
+```
+-- new share
+net share tmp=c:\tmp /GRANT:EVERYONE,FULL
+-- list shared folder
+net share
+```
 
 ## msi install / uninstall
 
