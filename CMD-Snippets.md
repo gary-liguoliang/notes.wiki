@@ -85,3 +85,11 @@ IF EXIST TestData\excel_files rmdir /s/q TestData\excel_files|| Exit -1
 msiexec /x tools.msi /q
 msiexec /i tool.msi TARGETDIR="C:\dev\tools\latest\" /qb /L*V "c:\tmp\install.log"
 ```
+
+##PsExec
+
+```
+PsExec.exe \\HOST -accepteula cmd /c net share
+
+# /C     Run Command and then terminate
+```
