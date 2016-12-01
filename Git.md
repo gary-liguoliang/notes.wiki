@@ -5,9 +5,16 @@
 git clean -f
 ```
 
-### Revert commits
+### Revert commits -- will create anther commit
 ```
 git revert <commit 1> <commit 2>
+```
+
+### Revert unpushed commits
+```
+git reset --soft HEAD~1
+git reset --soft origin 
+git reset --hard origin  # will remove your changes
 ```
 
 
