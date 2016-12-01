@@ -27,6 +27,11 @@ kill by pid:  Taskkill /PID 27620 /F
 
 ## Services
 
+### query service
+```
+sc qc serverName
+```
+
 ### stop start service
 ```
 sc \\server stop service
