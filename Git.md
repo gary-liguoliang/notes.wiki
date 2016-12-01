@@ -1,3 +1,15 @@
+## Revert
+
+### clean untracked file/folder
+```
+git clean -f
+```
+
+### Revert commits
+```
+git revert <commit 1> <commit 2>
+```
+
 
 ### [Ignore certificate](http://stackoverflow.com/questions/11621768/how-can-i-make-git-accept-a-self-signed-certificate)
 ```
