@@ -73,3 +73,12 @@ def add_to_processed_list(email):
     with open('email_list_processed.txt', "a") as f2:
         f2.write("%s\n" % email)
 ```
+
+## Collections
+
+### map/dict
+```python
+users = {'sid1': 'UserA', 'sid2': 'user2'}
+for k, v in users.iteritems():
+    print k, v
+```
