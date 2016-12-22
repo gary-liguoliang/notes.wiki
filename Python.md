@@ -20,11 +20,15 @@
 ```python
 >>> datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
 '20161106_172316'
->>> datetime.datetime.strptime('11/28/2016', "%m/%d/%Y")
+>>> t1 = datetime.datetime.strptime('11/28/2016', "%m/%d/%Y")
 datetime.datetime(2016, 11, 28, 0, 0)
+
+>> diff = datetime.datetime.now() = t1
+>> diff.days
+22 
 ```
 [python datetime format](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior)
-
+[timedelta](https://docs.python.org/2/library/datetime.html#timedelta-objects)
 ## File Operation
 **Get the path of current python file**
 ```python
@@ -72,6 +76,11 @@ def get_email_list(email_file):
 def add_to_processed_list(email):
     with open('email_list_processed.txt', "a") as f2:
         f2.write("%s\n" % email)
+```
+
+**last modified datetime**
+```python
+last_modified_on = datetime.datetime.fromtimestamp(os.path.getmtime(f))
 ```
 
 ## Collections
