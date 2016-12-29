@@ -91,3 +91,31 @@ users = {'sid1': 'UserA', 'sid2': 'user2'}
 for k, v in users.iteritems():
     print k, v
 ```
+
+
+## XML
+```python
+from lxml import etree
+from lxml import html
+
+
+if __name__ == '__main__':
+    xml = """
+    <root>
+        <trade>
+            <amount>19999</amount>
+        </trade>
+    </root>
+    """
+
+    root = html.fromstring(xml)
+    amount = root.xpath('//amount')
+    amount[0].text = u'' + str(-1 * int(amount[0].text))
+
+    print etree.tostring(root)
+
+    e_trade_id = root.xpath('/element-not-exists/trade_id')
+    if not len(e_trade_id):
+        print 'trade_id not found!'
+
+```
