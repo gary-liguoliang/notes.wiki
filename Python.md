@@ -92,6 +92,15 @@ for k, v in users.iteritems():
     print k, v
 ```
 
+### zip
+```python
+>>> k=['a', 'b', 'c']
+>>> v=[1, 2, 3]
+>>> zip(k, v)
+[('a', 1), ('b', 2), ('c', 3)]
+>>> dict(zip(k, v))
+{'a': 1, 'c': 3, 'b': 2}
+```
 
 ## XML
 ```python
