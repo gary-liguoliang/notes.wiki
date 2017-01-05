@@ -42,3 +42,11 @@ select user();
 CREATE DATABASE pt;
 
 ```
+
+## SQL Server
+**drop table if exists**
+```sql
+IF OBJECT_ID('dbo.Product, 'U') IS NOT NULL
+ DROP TABLE dbo.Product;
+```
+[since MSSQL 2016](https://blogs.msdn.microsoft.com/sqlserverstorageengine/2015/11/03/drop-if-exists-new-thing-in-sql-server-2016/): ```DROP TABLE IF EXISTS dbo.Product```
