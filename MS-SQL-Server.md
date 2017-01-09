@@ -30,6 +30,13 @@ IF NOT EXISTS (SELECT TOP 10 * FROM USERS WHERE USER_NAME = 'bot')
 
 **SQLCMD**
 - run sql
-```sqlcmd -S hostname\db -v VAR1='V1' -U user -P password -i input.sql -o output.log```
+```cmd
+sqlcmd -S hostname\db -v VAR1='V1' -U user -P password -i input.sql -o output.log
+sqlcmd -Q "SELECT * FROM AdventureWorks2012.Person.Person" -o MyOutput.txt  
+-q "cmdline query"  -Q "cmdline query" (and exit)
+
+```
 - [get variable in SQL](https://msdn.microsoft.com/en-us/library/ms188714.aspx)
 ```PRINT $(VAR1)```
+
+
