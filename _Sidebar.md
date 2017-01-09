@@ -1,0 +1,14 @@
+- Database
+ - SQL
+ - MS SQL
+- CLI
+ - Bash
+ - CMD
+ - PowerShell
+- Language 
+ - Python
+ - Java
+   - Maven
+- Tools
+ - Git
+ - SVN
