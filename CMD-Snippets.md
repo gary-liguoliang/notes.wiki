@@ -103,3 +103,9 @@ PsExec.exe \\HOST -accepteula cmd /c net share
 
 # /C     Run Command and then terminate
 ```
+
+## mklink
+```
+mklink /d Code C:\dev\ide-config\vs.Code
+```
+[mklink](https://technet.microsoft.com/en-us/library/cc753194(v=ws.11).aspx)
