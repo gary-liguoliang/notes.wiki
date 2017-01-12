@@ -76,7 +76,7 @@ robocopy c:/tmp/sf c:/tmp/dest /MIR
 ```
 return code: `1` - `One of more files were copied successfully.` [robocopy return codes](https://blogs.technet.microsoft.com/deploymentguys/2008/06/16/robocopy-exit-codes/)
 
-## if exist
+## if exist delete folder
 ```
 IF EXIST TestData\excel_files rmdir /s/q TestData\excel_files|| Exit -1
 ```
