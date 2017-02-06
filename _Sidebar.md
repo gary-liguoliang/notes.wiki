@@ -1,6 +1,6 @@
 - CLI
  - Bash
- - CMD
+ - [CMD](../CMD-Snippets)
  - PowerShell
 - Database
  - SQL
