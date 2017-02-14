@@ -7,7 +7,12 @@
 
 ## sed
 
-**remove lines contains string&&
+**remove lines contains string**
 ```bash
 sed '/Screenshot/, /^/d' report.html  > reprot.without.screen.html
+```
+
+**replace**
+```bash
+$ sed -ie 's/is/was/g' abc.txt
 ```
