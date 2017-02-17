@@ -24,8 +24,14 @@ git reset HEAD test/file
 
 ## Branch
 ```
+git branch -r # list remote branches
 git fetch  # update remote-tracking branches, safe to run anytime
+
+git push origin --delete bugfix/login-issue # delete remote branch
+git branch -D bugfix/login-issue # delete local branch
 ```
+
+
 
 ### [Ignore certificate](http://stackoverflow.com/questions/11621768/how-can-i-make-git-accept-a-self-signed-certificate)
 ```
