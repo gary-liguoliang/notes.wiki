@@ -22,6 +22,10 @@ git reset --hard origin  # will remove your changes
 git reset HEAD test/file
 ```
 
+## Branch
+```
+git fetch  # update remote-tracking branches, safe to run anytime
+```
 
 ### [Ignore certificate](http://stackoverflow.com/questions/11621768/how-can-i-make-git-accept-a-self-signed-certificate)
 ```
