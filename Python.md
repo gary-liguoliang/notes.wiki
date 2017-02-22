@@ -128,3 +128,9 @@ if __name__ == '__main__':
         print 'trade_id not found!'
 
 ```
+
+## pip
+```bash
+# install pip with proxy and accept certificate
+pip install pywinrm --proxy http://proxy.server:80 --trusted-host pypi.python.org
+```
