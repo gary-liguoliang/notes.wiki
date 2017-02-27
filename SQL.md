@@ -25,7 +25,7 @@ statement.execute(String.format("INSERT INTO EMPLOYEE (SID, REPORT_TO, NAME_FIRS
 
 ## JDBC Connection String
  - **H2 (FileBased)**: ```jdbc:h2:/tmp/h2-test/db```
- - **H2 (InMemory)**: ```dbc:h2:mem:test```
+ - **H2 (InMemory)**: ```jdbc:h2:mem:test```
  - **MySQL**: ```jdbc:mysql://localhost:3307/testDB```
 
 
