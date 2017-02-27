@@ -7,6 +7,12 @@
 3
 >>> s.rindex('o')
 12
+
+    try:
+        print s.index('yahoo')
+    except ValueError as e:
+        print 'cannot find the value: %s' % e
+
 ```
 
 **adjust**
