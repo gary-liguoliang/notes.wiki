@@ -56,5 +56,6 @@ IF OBJECT_ID('dbo.Product, 'U') IS NOT NULL
 ```sql
 mysql> show databases;
 mysql> SELECT User FROM mysql.user; -- show users
-mysql> select * from mysql.db where db = 'blog_guoliang_main'; -- show user accesses
+mysql> select * from mysql.db where db = 'db1'; -- show user accesses
+mysql>  GRANT ALL ON db1.* TO user1
 ```
